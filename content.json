@@ -146,7 +146,7 @@
     {
       "id": "fiscal-inaction-as-monetary-support",
       "title": "Fiscal Inaction as Monetary Support",
-      "url": "https://lianchen.github.io/website/mpfp.pdf",
+      "url": "https://lianchen.github.io/website/mpfp_main.pdf",
       "coauthors": "George-Marios Angeletos and Christian Wolf",
       "status": "R&R at",
       "venue": "Econometrica",
@@ -155,7 +155,16 @@
       "topics": [
         "macro-policy"
       ],
-      "links": []
+      "links": [
+        {
+          "label": "Supplementary Appendix",
+          "url": "https://lianchen.github.io/website/mpfp_supplement.pdf"
+        },
+        {
+          "label": "Additional Materials",
+          "url": "https://lianchen.github.io/website/mpfp_additional_materials.pdf"
+        }
+      ]
     },
     {
       "id": "deficits-and-inflation-hank-meets-ftpl",
