@@ -125,25 +125,6 @@
       "links": []
     },
     {
-      "id": "householdbench",
-      "title": "HouseholdBench: Evaluating Large Language Models as Predictors of Household Economic Behavior",
-      "url": "https://lianchen.github.io/website/HouseholdBench.pdf",
-      "coauthors": "Jin Huang, Diego Ferreras Garrucho, Yutong Xie, Walter M. Yuan, Qiaozhu Mei, and Jonathon Hazell",
-      "status": "",
-      "group": "working",
-      "badge": "NEW",
-      "topics": [
-        "ml-ai",
-        "behavioral"
-      ],
-      "links": [
-        {
-          "label": "Project website",
-          "url": "https://jn-huang.github.io/householdbench/"
-        }
-      ]
-    },
-    {
       "id": "fiscal-inaction-as-monetary-support",
       "title": "Fiscal Inaction as Monetary Support",
       "url": "https://lianchen.github.io/website/mpfp_main.pdf",
@@ -193,6 +174,28 @@
         "macro-finance"
       ],
       "links": []
+    },
+    {
+      "id": "householdbench",
+      "title": "HouseholdBench: Evaluating Large Language Models as Predictors of Household Economic Behavior",
+      "url": "https://lianchen.github.io/website/HouseholdBench.pdf",
+      "coauthors": "Jin Huang, Diego Ferreras Garrucho, Yutong Xie, Walter M. Yuan, Qiaozhu Mei, and Jonathon Hazell",
+      "status": "Accepted at the",
+      "group": "published",
+      "badge": "",
+      "topics": [
+        "ml-ai",
+        "behavioral"
+      ],
+      "links": [
+        {
+          "label": "Project website",
+          "url": "https://jn-huang.github.io/householdbench/"
+        }
+      ],
+      "venue": "International Conference on Learning Representations",
+      "venue_note": "(ICLR 2027)",
+      "publication_type": "survey-conference"
     },
     {
       "id": "beliefs-about-the-economy-are-excessively-sensitive-to-household-level-shocks-evidence-from-linked-survey-and-administrative-data",
